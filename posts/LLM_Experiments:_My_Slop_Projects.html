@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+          <head>
+            <meta charset="UTF-8">
+            <link rel="shortcut icon" type="image/png" href="/favicon.png">
+            <link rel="stylesheet" href="/static/style.css">
+            <title>LLM Experiments: Recent Slop Projects</title>
+          </head>
+          <body>
+          <header><div class="markdown-heading"><h1 class="heading-element">trev's website</h1><a id="user-content-trevs-website" class="anchor" aria-label="Permalink: trev's website" href="#trevs-website"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<p><a href="/index.html">Home</a>
+<a href="/posts/index.html">Posts</a>
+<a href="/about/index.html">About</a></p></header>
+            <div class="markdown-heading"><h1 class="heading-element">LLM Experiments: Recent Slop Projects</h1><a id="user-content-llm-experiments-recent-slop-projects" class="anchor" aria-label="Permalink: LLM Experiments: Recent Slop Projects" href="#llm-experiments-recent-slop-projects"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+
+<blockquote>
+<p>Skip to the bottom for project list</p>
+</blockquote>
+<p>Slop that I generated and have been "orchestrating" for the past 2
+months in order to "learn" LLM code generation and
+"development". Hehe.</p>
+<p>If I let my LLM subscriptions run out then I think I'll have enough to
+play with for a while.</p>
+<div class="markdown-heading"><h3 class="heading-element">Favorites</h3><a id="user-content-favorites" class="anchor" aria-label="Permalink: Favorites" href="#favorites"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<p><code>gnome-topbar</code> is something I've been daily driving since starting on
+it. It was originally a fork of a project called <code>vibepanel</code>, but I
+stripped it down a lot and basically made it into GNOME's topbar with
+my own opinionated tweaks and features. It's slick and incorporates
+notifications and quick settings so it's a bit like a shell, not just
+a bar.</p>
+<p><code>guixboy</code> and <code>guix-lsp</code> have proven themselves useful enough for me
+with daily driving Guix System. <code>guixboy</code> is basically a crazy version
+of a few scripts I had to help me reconfigure my system/home. Having
+the LSP can help a lot with writing and editing packages. I mostly use
+it for updating hashes when I bump a commit in one of my packages. It
+also has a lot of snippets and immediate documentation that works well
+with Emacs + eglot.</p>
+<p><code>guix-p2p</code> sounds really awesome on paper, but it's less awesome when
+you're the only one on the p2p network and the Guix community is
+generally against AI/LLMs.</p>
+<p><code>guix-bitcoin</code> definitely has some potential for maintainability. I
+think I will keep chipping away at it even if I let my LLM
+subscriptions end. It's quite maintainable since it's just guix
+packages and services. The upfront work was just difficult and would
+have taken me a long time. LLMs do a great job with Guix
+packages/services which are super cryptic at times, especially for
+something huge like Mempool.space.</p>
+<p><code>spacesniffer1000</code> was made due to pure nostalgia reasons. I should
+refine it more. It's still not as good as the Windows original.</p>
+<p>I'm also working on an <a href="https://github.com/trevarj/emacs/tree/wlshm-backend">Emacs
+backend</a> due to
+my woes with emacs PGTK performance on a 4K monitor with fractional
+scaling. Maybe I'll just switch to VSCode or nano?</p>
+<div class="markdown-heading"><h3 class="heading-element">Projects</h3><a id="user-content-projects" class="anchor" aria-label="Permalink: Projects" href="#projects"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<table>
+<thead>
+<tr>
+<th>Project</th>
+<th>What it does</th>
+<th>Lang</th>
+<th>Link</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>btc_foss</td>
+<td>Timeline of Bitcoin FOSS contributions</td>
+<td>Rust</td>
+<td><a href="https://github.com/trevarj/btc_foss">github</a></td>
+</tr>
+<tr>
+<td>gnome-topbar</td>
+<td>GNOME-style top bar for Wayland compositors</td>
+<td>Rust</td>
+<td><a href="https://github.com/trevarj/gnome-topbar">github</a></td>
+</tr>
+<tr>
+<td>guix-agent-container</td>
+<td>Run claude/codex in an isolated Guix container: RO home, masked secrets, host-side commit-only signing oracle, filtered guix surface</td>
+<td>Shell</td>
+<td><a href="https://github.com/trevarj/guix-agent-container">github</a></td>
+</tr>
+<tr>
+<td>guix-bitcoin</td>
+<td>GNU Guix channel for the bitcoin ecosystem: nodes, wallets, libraries, Lightning, indexers, explorers</td>
+<td>Scheme</td>
+<td><a href="https://codeberg.org/trevarj/guix-bitcoin" rel="nofollow">codeberg</a></td>
+</tr>
+<tr>
+<td>guix-lsp</td>
+<td>Rust LSP server and Eglot integration for Guix Scheme files</td>
+<td>Rust</td>
+<td><a href="https://codeberg.org/trevarj/guix-lsp" rel="nofollow">codeberg</a></td>
+</tr>
+<tr>
+<td>guix-p2p</td>
+<td>P2P binary substitute distribution for GNU Guix</td>
+<td>Rust</td>
+<td><a href="https://codeberg.org/trevarj/guix-p2p" rel="nofollow">codeberg</a></td>
+</tr>
+<tr>
+<td>guix-toys</td>
+<td>Static Guix channel package/service/symbol search — fork of ~whereiseveryone/toys with a GitHub Pages frontend</td>
+<td>Scheme</td>
+<td><a href="https://github.com/trevarj/guix-toys">github</a></td>
+</tr>
+<tr>
+<td>guixboy</td>
+<td>A friendly companion for Guix</td>
+<td>Scheme</td>
+<td><a href="https://codeberg.org/trevarj/guixboy" rel="nofollow">codeberg</a></td>
+</tr>
+<tr>
+<td>sigil-bitcoin</td>
+<td>Bitcoin libraries for Sigil lang</td>
+<td>Sigil</td>
+<td><a href="https://codeberg.org/trevarj/sigil-bitcoin" rel="nofollow">codeberg</a></td>
+</tr>
+<tr>
+<td>siglings</td>
+<td>Learn the Sigil language via self-checking exercises (Rustlings/Ziglings style), ending in a prompt-to-code capstone</td>
+<td>Sigil/Elisp</td>
+<td><a href="https://codeberg.org/trevarj/siglings" rel="nofollow">codeberg</a></td>
+</tr>
+<tr>
+<td>spacesniffer1000</td>
+<td>Sniff out diskspace</td>
+<td>Rust</td>
+<td><a href="https://github.com/trevarj/spacesniffer1000">github</a></td>
+</tr>
+<tr>
+<td>this-week-in-guix</td>
+<td>"This week in Guix" digest generator</td>
+<td>Python</td>
+<td><a href="https://github.com/trevarj/this-week-in-guix">github</a></td>
+</tr>
+<tr>
+<td>yoink</td>
+<td>Terminal music browser: browse MusicBrainz, queue albums, download from YouTube Music via yt-dlp into a tagged local library</td>
+<td>Python</td>
+<td><a href="https://github.com/trevarj/yoink">github</a></td>
+</tr>
+</tbody>
+</table>
+            <footer><p><a href="https://craftering.systemcrafters.net/@trev/previous" rel="nofollow">🠜</a>
+<a href="https://craftering.systemcrafters.net/" rel="nofollow">Craftering (System Crafters)</a>
+<a href="https://craftering.systemcrafters.net/@trev/next" rel="nofollow">🠞</a></p>
+<p>Trevor Arjeski -
+<a href="https://github.com/trevarj">github</a>
+<a href="https://codeberg.org/trevarj" rel="nofollow">codeberg</a>
+<a href="mailto:tmarjeski@gmail.com">mail</a>
+<a href="/rss.xml">rss</a></p>
+<div></div></footer>
+                      <script defer src="/static/theme-switch.js"></script>
+          </body>
+          </html>
