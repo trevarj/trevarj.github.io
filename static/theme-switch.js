@@ -7,12 +7,16 @@
     { value: "nord", label: "Nord" },
     { value: "jade", label: "Jade" },
     { value: "monochrome", label: "Monochrome" },
+    { value: "ayu", label: "Ayu (Auto)" },
+    { value: "kanagawa", label: "Kanagawa (Auto)" },
+    { value: "modus", label: "Modus (Auto)" },
+    { value: "tokyo-night", label: "Tokyo Night" },
   ];
   const legacyThemeMap = {
     mickeyds: "monochrome",
   };
 
-  const defaultTheme = themes[0].value;
+  const defaultTheme = "kanagawa";
   const storageKey = "trev-theme";
   const fallbackTheme = "amber";
   const isThemeValid = (theme) =>
@@ -76,7 +80,7 @@
       return;
     }
 
-    if (document.getElementById("theme-select")) {
+    if (document.querySelector("#theme-select")) {
       return;
     }
 
@@ -95,7 +99,7 @@
       const option = document.createElement("option");
       option.value = theme.value;
       option.textContent = theme.label;
-      select.appendChild(option);
+      select.append(option);
     }
 
     if (!placeholder || !placeholder.children.length) {
@@ -103,7 +107,7 @@
     }
 
     if (!footer.contains(wrapper)) {
-      footer.appendChild(wrapper);
+      footer.append(wrapper);
     }
 
     const currentTheme = getCurrentTheme();
