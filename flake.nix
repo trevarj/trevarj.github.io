@@ -14,6 +14,16 @@
       '';
     in
     {
+      devShells.${system}.default = pkgs.mkShell {
+        packages = with pkgs; [
+          curl
+          jq
+          libxml2
+          wget
+          python3
+        ];
+      };
+
       apps.${system}.default = {
         type = "app";
         program = "${serve}";
