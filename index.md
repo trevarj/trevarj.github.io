@@ -24,19 +24,19 @@ GPG: `A6C2 0D0C 2AD8 38F9 4907 0EA3 A52D 6879 4EBE D758`
 <!-- raw -->
 <div class="project-badges" aria-label="LLM project sites">
   <a class="project-badge" href="/motd/" aria-label="motd">
-    <img src="/static/assets/badges/motd.png" alt="" width="1925" height="529">
+    <img src="/static/assets/badges/motd.png" alt="" width="189" height="52">
   </a>
   <a class="project-badge" href="/guix-p2p/" aria-label="guix-p2p">
-    <img src="/static/assets/badges/guix-p2p.png" alt="" width="2098" height="552">
+    <img src="/static/assets/badges/guix-p2p.png" alt="" width="198" height="52">
   </a>
   <a class="project-badge" href="/guix-toys/" aria-label="guix-toys">
-    <img src="/static/assets/badges/guix-toys.png" alt="" width="2048" height="524">
+    <img src="/static/assets/badges/guix-toys.png" alt="" width="203" height="52">
   </a>
   <a class="project-badge" href="/sun-chaser-game/" aria-label="Sunchaser">
-    <img src="/static/assets/badges/sunchaser.png" alt="" width="2022" height="475">
+    <img src="/static/assets/badges/sunchaser.png" alt="" width="221" height="52">
   </a>
   <a class="project-badge" href="/this-week-in-guix/" aria-label="This Week in Guix">
-    <img src="/static/assets/badges/week-in-guix.png" alt="" width="2022" height="528">
+    <img src="/static/assets/badges/week-in-guix.png" alt="" width="199" height="52">
   </a>
 </div>
 <!-- endraw -->
@@ -54,13 +54,13 @@ used to make this site.<br>
 <!-- raw -->
 <div class="project-badges" aria-label="Pre-LLM project sites">
   <a class="project-badge" href="/skifree-rs/" aria-label="SkiFree">
-    <img src="/static/assets/badges/skifree.png" alt="" width="2103" height="561">
+    <img src="/static/assets/badges/skifree.png" alt="" width="195" height="52">
   </a>
   <a class="project-badge" href="https://github.com/trevarj/emacs.d" aria-label="Emacs configuration">
-    <img src="/static/assets/badges/emacs-d.png" alt="" width="2063" height="576">
+    <img src="/static/assets/badges/emacs-d.png" alt="" width="186" height="52">
   </a>
   <a class="project-badge" href="https://github.com/trevarj/dotfiles" aria-label="Linux dotfiles">
-    <img src="/static/assets/badges/dotfiles.png" alt="" width="2071" height="488">
+    <img src="/static/assets/badges/dotfiles.png" alt="" width="221" height="52">
   </a>
 </div>
 <!-- endraw -->
