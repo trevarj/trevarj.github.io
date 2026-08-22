@@ -12,6 +12,7 @@ html[data-theme="monochrome"]::backdrop {
   --border: #494949;
   --border-soft: rgba(236, 236, 236, 0.21);
   --accent: #b5b5b5;
+  --accent-rgb: 181 181 181;
   --accent-hover: #efefef;
   --accent-text: #111111;
   --code: #ffffff;

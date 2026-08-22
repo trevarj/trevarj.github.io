@@ -14,6 +14,7 @@ html:has(:target#user-content-theme-nord)::backdrop {
   --border: #4c566a;
   --border-soft: rgba(94, 129, 172, 0.24);
   --accent: #88c0d0;
+  --accent-rgb: 136 192 208;
   --accent-hover: #d8dee9;
   --accent-text: #2e3440;
   --code: #d08770;

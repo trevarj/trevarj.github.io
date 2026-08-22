@@ -12,6 +12,7 @@ html[data-theme="jade"]::backdrop {
   --border: #4b8f63;
   --border-soft: rgba(80, 190, 130, 0.26);
   --accent: #61d58f;
+  --accent-rgb: 97 213 143;
   --accent-hover: #85ebb0;
   --accent-text: #10271f;
   --code: #9af3b0;

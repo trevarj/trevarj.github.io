@@ -1,0 +1,334 @@
+/* Flat editor themes. Adaptive palettes follow the system preference. */
+:is(
+  html[data-theme="ayu"],
+  html[data-theme="kanagawa"],
+  html[data-theme="modus"],
+  html[data-theme="tokyo-night"]
+),
+:is(
+  html[data-theme="ayu"],
+  html[data-theme="kanagawa"],
+  html[data-theme="modus"],
+  html[data-theme="tokyo-night"]
+)::backdrop {
+  --bg-deep: color-mix(in srgb, var(--bg) 88%, black);
+  --panel-bg: color-mix(in srgb, var(--accent-bg) 88%, transparent);
+  --panel-bg-strong: color-mix(in srgb, var(--accent-bg) 95%, transparent);
+  --border-soft: rgb(var(--accent-rgb) / 0.24);
+  --selection-text: var(--text);
+  --selection-bg: rgb(var(--accent-rgb) / 0.25);
+  --body-bg-start: color-mix(in srgb, var(--bg) 96%, var(--accent));
+  --body-bg-mid: var(--bg);
+  --body-bg-end: color-mix(in srgb, var(--bg) 94%, black);
+  --body-ambient-top: rgb(var(--accent-rgb) / 0.045);
+  --body-ambient-bottom: rgb(var(--accent-rgb) / 0.03);
+  --body-grain-line: transparent;
+  --scanline-dark: transparent;
+  --scanline-bright: transparent;
+  --scanline-sweep-a: transparent;
+  --scanline-sweep-b: transparent;
+  --scanline-sweep-c: transparent;
+  --header-veil-top: rgb(var(--accent-rgb) / 0.055);
+  --header-veil-bottom: rgb(var(--accent-rgb) / 0.015);
+  --header-shadow: transparent;
+  --header-divider-soft: transparent;
+  --header-divider-core: transparent;
+  --main-vignette: transparent;
+  --footer-divider: var(--border);
+  --link-decoration: rgb(var(--accent-rgb) / 0.7);
+  --link-hover-shadow: none;
+  --link-focus-inner: none;
+  --link-focus-outer: none;
+  --button-top: color-mix(in srgb, var(--accent) 82%, white);
+  --button-bottom: var(--accent);
+  --button-hover-shadow: none;
+  --button-focus-shadow: none;
+  --select-overlay-top: rgb(var(--accent-rgb) / 0.055);
+  --select-overlay-bottom: rgb(var(--accent-rgb) / 0.012);
+  --select-surface: color-mix(in srgb, var(--bg-deep) 72%, transparent);
+  --select-border: var(--border);
+  --select-focus: none;
+  --link-glow: none;
+  --link-glow-strong: none;
+  --crt-glow: none;
+  --crt-glow-strong: none;
+  --crt-panel-shadow: none;
+  --grain-strength: 0;
+  --snow-layers: none;
+  --snow-opacity: 0;
+  --snow-animation: none;
+  --link-flicker-duration: 0s;
+}
+
+html[data-theme="ayu"],
+html[data-theme="ayu"]::backdrop {
+  color-scheme: dark;
+  --accent-rgb: 89 194 255;
+  --bg: #0a0e14;
+  --accent-bg: #11151c;
+  --text: #b3b1ad;
+  --text-light: #9da5b4;
+  --text-muted: #8a9199;
+  --border: #3b4654;
+  --accent: #59c2ff;
+  --accent-hover: #aad94c;
+  --accent-text: #0a0e14;
+  --code: #aad94c;
+  --preformatted: #b3b1ad;
+  --marked: #ffb454;
+  --disabled: #27313d;
+  --heading-color: #ffb454;
+}
+
+html[data-theme="kanagawa"],
+html[data-theme="kanagawa"]::backdrop {
+  color-scheme: dark;
+  --accent-rgb: 126 156 216;
+  --bg: #1f1f28;
+  --accent-bg: #2a2a37;
+  --text: #dcd7ba;
+  --text-light: #c8c093;
+  --text-muted: #9cabca;
+  --border: #54546d;
+  --accent: #7e9cd8;
+  --accent-hover: #a3d4d5;
+  --accent-text: #1f1f28;
+  --code: #98bb6c;
+  --preformatted: #dcd7ba;
+  --marked: #c34043;
+  --disabled: #363646;
+  --heading-color: #e6c384;
+}
+
+html[data-theme="modus"],
+html[data-theme="modus"]::backdrop {
+  color-scheme: dark;
+  --accent-rgb: 47 175 255;
+  --bg: #000000;
+  --accent-bg: #1e1e1e;
+  --text: #ffffff;
+  --text-light: #bfc0c4;
+  --text-muted: #989898;
+  --border: #646464;
+  --accent: #2fafff;
+  --accent-hover: #79caff;
+  --accent-text: #000000;
+  --code: #44bc44;
+  --preformatted: #ffffff;
+  --marked: #f78fe7;
+  --disabled: #333333;
+  --heading-color: #feacd0;
+}
+
+html[data-theme="tokyo-night"],
+html[data-theme="tokyo-night"]::backdrop {
+  color-scheme: dark;
+  --accent-rgb: 122 162 247;
+  --bg: #1a1b26;
+  --accent-bg: #24283b;
+  --text: #c0caf5;
+  --text-light: #a9b1d6;
+  --text-muted: #737da8;
+  --border: #414868;
+  --accent: #7aa2f7;
+  --accent-hover: #7dcfff;
+  --accent-text: #1a1b26;
+  --code: #9ece6a;
+  --preformatted: #c0caf5;
+  --marked: #bb9af7;
+  --disabled: #2f334d;
+  --heading-color: #bb9af7;
+}
+
+@media (prefers-color-scheme: light) {
+  html[data-theme="ayu"],
+  html[data-theme="ayu"]::backdrop {
+    color-scheme: light;
+    --accent-rgb: 0 100 150;
+    --bg: #fafafa;
+    --accent-bg: #f3f4f5;
+    --text: #4c5761;
+    --text-light: #5c6773;
+    --text-muted: #667581;
+    --border: #9da6ad;
+    --accent: #006496;
+    --accent-hover: #004e77;
+    --accent-text: #ffffff;
+    --code: #4f6f00;
+    --preformatted: #4c5761;
+    --marked: #f2ae49;
+    --disabled: #e5e7e9;
+    --heading-color: #8a4b00;
+  }
+
+  html[data-theme="kanagawa"],
+  html[data-theme="kanagawa"]::backdrop {
+    color-scheme: light;
+    --accent-rgb: 58 86 131;
+    --bg: #f2ecbc;
+    --accent-bg: #e7ddb5;
+    --text: #545464;
+    --text-light: #625e5a;
+    --text-muted: #716e61;
+    --border: #948775;
+    --accent: #3a5683;
+    --accent-hover: #253f68;
+    --accent-text: #ffffff;
+    --code: #4f6f36;
+    --preformatted: #545464;
+    --marked: #b35b79;
+    --disabled: #d8cfaa;
+    --heading-color: #8a3f5f;
+  }
+
+  html[data-theme="modus"],
+  html[data-theme="modus"]::backdrop {
+    color-scheme: light;
+    --accent-rgb: 0 49 169;
+    --bg: #ffffff;
+    --accent-bg: #f2f2f2;
+    --text: #000000;
+    --text-light: #595959;
+    --text-muted: #6f6f6f;
+    --border: #9f9f9f;
+    --accent: #0031a9;
+    --accent-hover: #001f70;
+    --accent-text: #ffffff;
+    --code: #006800;
+    --preformatted: #000000;
+    --marked: #721045;
+    --disabled: #dedede;
+    --heading-color: #721045;
+  }
+}
+
+:is(
+  html[data-theme="ayu"],
+  html[data-theme="kanagawa"],
+  html[data-theme="modus"],
+  html[data-theme="tokyo-night"]
+) body::before,
+:is(
+  html[data-theme="ayu"],
+  html[data-theme="kanagawa"],
+  html[data-theme="modus"],
+  html[data-theme="tokyo-night"]
+) body::after {
+  display: none;
+}
+
+:is(
+  html[data-theme="ayu"],
+  html[data-theme="kanagawa"],
+  html[data-theme="modus"],
+  html[data-theme="tokyo-night"]
+) :is(body, h1, h2, h3, h4, h5, h6, a, code, pre, kbd, samp, legend) {
+  text-shadow: none;
+}
+
+:is(
+  html[data-theme="ayu"],
+  html[data-theme="kanagawa"],
+  html[data-theme="modus"],
+  html[data-theme="tokyo-night"]
+) ::selection {
+  text-shadow: none;
+}
+
+:is(
+  html[data-theme="ayu"],
+  html[data-theme="kanagawa"],
+  html[data-theme="modus"],
+  html[data-theme="tokyo-night"]
+) :is(a:hover, a:focus-visible) {
+  animation: none;
+  box-shadow: none;
+}
+
+:is(
+  html[data-theme="ayu"],
+  html[data-theme="kanagawa"],
+  html[data-theme="modus"],
+  html[data-theme="tokyo-night"]
+) :is(body > header h1, body > header::after, body > footer::before) {
+  animation: none;
+  filter: none;
+}
+
+:is(
+  html[data-theme="ayu"],
+  html[data-theme="kanagawa"],
+  html[data-theme="modus"],
+  html[data-theme="tokyo-night"]
+) :is(textarea, select, input) {
+  background-color: color-mix(in srgb, var(--bg-deep) 82%, transparent);
+}
+
+:is(
+  html[data-theme="ayu"],
+  html[data-theme="kanagawa"],
+  html[data-theme="modus"],
+  html[data-theme="tokyo-night"]
+) pre {
+  background:
+    linear-gradient(180deg, rgb(var(--accent-rgb) / 0.05), rgba(0, 0, 0, 0.08)),
+    var(--bg-deep);
+}
+
+:is(
+  html[data-theme="ayu"],
+  html[data-theme="kanagawa"],
+  html[data-theme="modus"],
+  html[data-theme="tokyo-night"]
+) a[href="/static/profile.png"] {
+  background:
+    linear-gradient(180deg, rgb(var(--accent-rgb) / 0.055), transparent),
+    color-mix(in srgb, var(--bg-deep) 74%, transparent);
+  box-shadow: none;
+}
+
+:is(
+  html[data-theme="ayu"],
+  html[data-theme="kanagawa"],
+  html[data-theme="modus"],
+  html[data-theme="tokyo-night"]
+) :is(a[href="/static/profile.png"]:hover, a[href="/static/profile.png"]:focus-visible) {
+  background:
+    linear-gradient(180deg, rgb(var(--accent-rgb) / 0.08), transparent),
+    color-mix(in srgb, var(--bg-deep) 82%, transparent);
+}
+
+:is(
+  html[data-theme="ayu"],
+  html[data-theme="kanagawa"],
+  html[data-theme="modus"],
+  html[data-theme="tokyo-night"]
+) a[href="/static/profile.png"]::before {
+  display: none;
+}
+
+:is(
+  html[data-theme="ayu"],
+  html[data-theme="kanagawa"],
+  html[data-theme="modus"],
+  html[data-theme="tokyo-night"]
+) a[href="/static/profile.png"]::after {
+  animation: none !important;
+  box-shadow: none;
+}
+
+:is(
+  html[data-theme="ayu"],
+  html[data-theme="kanagawa"],
+  html[data-theme="modus"],
+  html[data-theme="tokyo-night"]
+) :is(img, video),
+:is(
+  html[data-theme="ayu"],
+  html[data-theme="kanagawa"],
+  html[data-theme="modus"],
+  html[data-theme="tokyo-night"]
+) a[href="/static/profile.png"] img {
+  filter: none;
+  opacity: 1;
+}
