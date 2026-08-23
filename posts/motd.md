@@ -6,11 +6,11 @@ learning how to modernly develop software [trigger warning]. It
 started as a bit of a joke but then got pretty serious once I started
 using it daily and then other people started using it as well.
 
-From as far as I can tell, no other IRC clients on Android have a
+As far as I can tell, no other IRC clients on Android have a
 "modern" chat app feel. When I say "modern", I mean like Telegram, of
-course. This is what I was trying to target and judging from the
-feedback I've gotten in the #motd channel, other people think so too -
-even the haters!:
+course. This is what I was aiming for, and I think I've achieved it.
+Judging from the feedback I've gotten in the #motd channel, other
+people think so too, even the haters:
 
 ```
  <motd-lover1> I wonder how much of it is vibe coded.
