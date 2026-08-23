@@ -16,9 +16,26 @@
         "type": "github"
       }
     },
+    "poogo": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1781195724,
+        "narHash": "sha256-WEtGYVblsfi9QOYTtKRoBeB91kQhDuS+DR0K2Rb8V1c=",
+        "owner": "trevarj",
+        "repo": "poogo",
+        "rev": "4869179d8888783afd79f1a61a37e22ce927e263",
+        "type": "github"
+      },
+      "original": {
+        "owner": "trevarj",
+        "repo": "poogo",
+        "type": "github"
+      }
+    },
     "root": {
       "inputs": {
-        "nixpkgs": "nixpkgs"
+        "nixpkgs": "nixpkgs",
+        "poogo": "poogo"
       }
     }
   },
