@@ -877,11 +877,11 @@ highly skilled and generous with his time.</p>
 learning how to modernly develop software [trigger warning]. It
 started as a bit of a joke but then got pretty serious once I started
 using it daily and then other people started using it as well.</p>
-<p>From as far as I can tell, no other IRC clients on Android have a
+<p>As far as I can tell, no other IRC clients on Android have a
 "modern" chat app feel. When I say "modern", I mean like Telegram, of
-course. This is what I was trying to target and judging from the
-feedback I've gotten in the #motd channel, other people think so too -
-even the haters!:</p>
+course. This is what I was aiming for, and I think I've achieved it.
+Judging from the feedback I've gotten in the #motd channel, other
+people think so too, even the haters:</p>
 <pre><code> &lt;motd-lover1&gt; I wonder how much of it is vibe coded.
                I really love it
         &lt;trev&gt; motd-lover1: all
