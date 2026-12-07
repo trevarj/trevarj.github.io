@@ -1,16 +1,22 @@
 <!DOCTYPE html>
+<html lang="en">
           <head>
             <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1">
             <link rel="shortcut icon" type="image/png" href="/favicon.png">
             <link rel="stylesheet" href="/static/style.css">
             <title>RSS/Atom Feed Reader in BASH!</title>
           </head>
           <body>
-          <header><div class="markdown-heading"><h1 class="heading-element">trev's website</h1><a id="user-content-trevs-website" class="anchor" aria-label="Permalink: trev's website" href="#trevs-website"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
-<p><a href="/index.html">Home</a>
-<a href="/posts/index.html">Posts</a>
-<a href="/about/index.html">About</a></p></header>
-            <div class="markdown-heading"><h1 class="heading-element">RSS/Atom Feed Reader in BASH!</h1><a id="user-content-rssatom-feed-reader-in-bash" class="anchor" aria-label="Permalink: RSS/Atom Feed Reader in BASH!" href="#rssatom-feed-reader-in-bash"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+          <a class="skip-link" href="#main-content">Skip to content</a>
+          <header><div class="markdown-heading"><h1 class="heading-element" id="trevs-website">trev's website</h1></div>
+<nav class="site-nav" aria-label="Primary">
+  <a href="/index.html">Home</a>
+  <a href="/posts/index.html">Posts</a>
+  <a href="/about/index.html">About</a>
+</nav></header>
+          <main id="main-content" tabindex="-1">
+            <div class="markdown-heading"><h1 class="heading-element" id="rssatom-feed-reader-in-bash">RSS/Atom Feed Reader in BASH!</h1></div>
 
 <p>I'm on a Bash spree <a href="/posts/my_new_SSG_and_blog.html">lately</a>, or as some might say,
 "going absolutely bonkers", "getting down with the sickness", "getting a few
@@ -22,7 +28,7 @@ macaroni</a>, but you connect the
 macaroni (elbows) to each other so it forms a kind of pipe system. Or maybe you
 remember <a href="https://www.youtube.com/watch?v=Uzx9ArZ7MUU" rel="nofollow">that screensaver</a> from
 the 90's with the pipes -- that's basically writing Bash!</p>
-<div class="markdown-heading"><h2 class="heading-element">Rationale</h2><a id="user-content-rationale" class="anchor" aria-label="Permalink: Rationale" href="#rationale"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<div class="markdown-heading"><h2 class="heading-element" id="rationale">Rationale</h2></div>
 <p>None of that makes any sense, but all you need to know is that I really wanted
 to read some RSS feeds and couldn't settle on a reader. They either seemed too
 complicated or just a pain to learn. I had used some of the suckless ones. I
@@ -37,7 +43,7 @@ needed into a few high level steps:</p>
 <li>Display the necessary fields to the user</li>
 <li>Have some minimal controls, like marking as read and opening in a browser</li>
 </ol>
-<div class="markdown-heading"><h2 class="heading-element">Getting to Work</h2><a id="user-content-getting-to-work" class="anchor" aria-label="Permalink: Getting to Work" href="#getting-to-work"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<div class="markdown-heading"><h2 class="heading-element" id="getting-to-work">Getting to Work</h2></div>
 <p>Immediately, I knew I wanted to use <a href="https://github.com/junegunn/fzf">fzf</a> for
 displaying and previewing the feed items, and providing some navigation and
 controls. XML is really annoying to me and an unintuitive format for querying
@@ -59,7 +65,7 @@ data to <code>fzf</code>.</p>
 <p>That's pretty much the interesting part. The rest is just configuration and
 glue. It's better just to take a look at this demo:</p>
 <p><a href="https://asciinema.org/a/656386" rel="nofollow"><img src="https://camo.githubusercontent.com/45607071d07cf0f4e4f2be7eabe11dddd3642b848ad4895d3d9d774469070236/68747470733a2f2f61736369696e656d612e6f72672f612f3635363338362e737667" alt="asciicast" data-canonical-src="https://asciinema.org/a/656386.svg" style="max-width: 100%;"></a></p>
-<div class="markdown-heading"><h2 class="heading-element">Shortcomings</h2><a id="user-content-shortcomings" class="anchor" aria-label="Permalink: Shortcomings" href="#shortcomings"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<div class="markdown-heading"><h2 class="heading-element" id="shortcomings">Shortcomings</h2></div>
 <p>After adding around 10 feeds with ~200 posts total, the performance is still
 decent, but you can tell that it isn't as snappy as other readers. This could
 probably be resolved with a sqlite database.</p>
@@ -70,6 +76,7 @@ posts in using a pipe or something. I don't think there is a way for them to
 maintain their order though, since <code>fzf</code> doesn't seem to have a way to keep
 things sorted.</p>
 <p><a href="https://github.com/trevarj/frdr">frdr (feed reader)</a></p>
+          </main>
             <footer><nav class="craftering-nav" aria-label="Craftering navigation">
   <a class="craftering-arrow" href="https://craftering.systemcrafters.net/@trev/previous" rel="nofollow" aria-label="Previous site in the Craftering"><span aria-hidden="true">←</span></a>
   <a class="project-badge craftering-badge" href="https://craftering.systemcrafters.net/" rel="nofollow" aria-label="Craftering (System Crafters)">

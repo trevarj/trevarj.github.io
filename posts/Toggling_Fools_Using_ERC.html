@@ -1,20 +1,26 @@
 <!DOCTYPE html>
+<html lang="en">
           <head>
             <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1">
             <link rel="shortcut icon" type="image/png" href="/favicon.png">
             <link rel="stylesheet" href="/static/style.css">
             <title>Toggling Fools Using ERC</title>
           </head>
           <body>
-          <header><div class="markdown-heading"><h1 class="heading-element">trev's website</h1><a id="user-content-trevs-website" class="anchor" aria-label="Permalink: trev's website" href="#trevs-website"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
-<p><a href="/index.html">Home</a>
-<a href="/posts/index.html">Posts</a>
-<a href="/about/index.html">About</a></p></header>
-            <div class="markdown-heading"><h1 class="heading-element">Toggling Fools Using ERC</h1><a id="user-content-toggling-fools-using-erc" class="anchor" aria-label="Permalink: Toggling Fools Using ERC" href="#toggling-fools-using-erc"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+          <a class="skip-link" href="#main-content">Skip to content</a>
+          <header><div class="markdown-heading"><h1 class="heading-element" id="trevs-website">trev's website</h1></div>
+<nav class="site-nav" aria-label="Primary">
+  <a href="/index.html">Home</a>
+  <a href="/posts/index.html">Posts</a>
+  <a href="/about/index.html">About</a>
+</nav></header>
+          <main id="main-content" tabindex="-1">
+            <div class="markdown-heading"><h1 class="heading-element" id="toggling-fools-using-erc">Toggling Fools Using ERC</h1></div>
 
 <p>To contradict my last post, I recently decided to replicate my Weechat IRC
 config in Emacs' ERC.</p>
-<div class="markdown-heading"><h2 class="heading-element">Problem</h2><a id="user-content-problem" class="anchor" aria-label="Permalink: Problem" href="#problem"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<div class="markdown-heading"><h2 class="heading-element" id="problem">Problem</h2></div>
 <p>There is a nice Weechat feature that allows you to modify the message color for
 messages sent by nicks that match a given regex. ERC can easily do this as well
 and the easiest way to do this is by adding some nicks to a list of "pals" and
@@ -25,7 +31,7 @@ button. Basically, I like to collapse all fools' messages so I can catch up on
 the real chat and then maybe see what the fools had to say later.</p>
 <p>Here's what I came up with after peeking into the erc.el file in the emacs
 source since I couldn't find how to do the exact thing online.</p>
-<div class="markdown-heading"><h2 class="heading-element">Solution</h2><a id="user-content-solution" class="anchor" aria-label="Permalink: Solution" href="#solution"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<div class="markdown-heading"><h2 class="heading-element" id="solution">Solution</h2></div>
 <p>The trick is all in <code>'erc-match-toggle-hidden-fools</code>, which will do exactly what
 it says - toggle your hidden fools. A caveat is that I have to add
 <code>'set-buffer-modified-p</code> instead of hitting RET after triggering
@@ -48,9 +54,10 @@ according to the documentation on the function definition.</p>
 <span class="pl-c1">:bind</span>
  <span class="pl-c1">:map</span> erc-mode-map
  (<span class="pl-s"><span class="pl-pds">"</span>C-c -<span class="pl-pds">"</span></span> <span class="pl-k">.</span> <span class="pl-c1">'erc/toggle-fools</span>)))</pre></div>
-<div class="markdown-heading"><h2 class="heading-element">Result</h2><a id="user-content-result" class="anchor" aria-label="Permalink: Result" href="#result"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<div class="markdown-heading"><h2 class="heading-element" id="result">Result</h2></div>
 <p>(Marvin2 is shown/hidden)</p>
 <p><a target="_blank" rel="noopener noreferrer" href="../static/assets/erc_fools.gif"><img src="../static/assets/erc_fools.gif" alt="Toggle fools" style="max-width: 100%;"></a></p>
+          </main>
             <footer><nav class="craftering-nav" aria-label="Craftering navigation">
   <a class="craftering-arrow" href="https://craftering.systemcrafters.net/@trev/previous" rel="nofollow" aria-label="Previous site in the Craftering"><span aria-hidden="true">←</span></a>
   <a class="project-badge craftering-badge" href="https://craftering.systemcrafters.net/" rel="nofollow" aria-label="Craftering (System Crafters)">

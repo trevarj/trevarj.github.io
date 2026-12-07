@@ -1,23 +1,29 @@
 <!DOCTYPE html>
+<html lang="en">
           <head>
             <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1">
             <link rel="shortcut icon" type="image/png" href="/favicon.png">
             <link rel="stylesheet" href="/static/style.css">
             <title>Bitcoin Open Source: My Introductory Contributions</title>
           </head>
           <body>
-          <header><div class="markdown-heading"><h1 class="heading-element">trev's website</h1><a id="user-content-trevs-website" class="anchor" aria-label="Permalink: trev's website" href="#trevs-website"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
-<p><a href="/index.html">Home</a>
-<a href="/posts/index.html">Posts</a>
-<a href="/about/index.html">About</a></p></header>
-            <div class="markdown-heading"><h1 class="heading-element">Bitcoin Open Source: My Introductory Contributions</h1><a id="user-content-bitcoin-open-source-my-introductory-contributions" class="anchor" aria-label="Permalink: Bitcoin Open Source: My Introductory Contributions" href="#bitcoin-open-source-my-introductory-contributions"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+          <a class="skip-link" href="#main-content">Skip to content</a>
+          <header><div class="markdown-heading"><h1 class="heading-element" id="trevs-website">trev's website</h1></div>
+<nav class="site-nav" aria-label="Primary">
+  <a href="/index.html">Home</a>
+  <a href="/posts/index.html">Posts</a>
+  <a href="/about/index.html">About</a>
+</nav></header>
+          <main id="main-content" tabindex="-1">
+            <div class="markdown-heading"><h1 class="heading-element" id="bitcoin-open-source-my-introductory-contributions">Bitcoin Open Source: My Introductory Contributions</h1></div>
 
 <p>It's almost the end of month 3 of the <a href="./Bitcoin_Core_Dev_Build_with_Guix.html">BOSS
 Challenge</a> and I want to go over my
 contributions and thoughts on my work.</p>
 <p>Note: this isn't really for anyone uninterested in Bitcoin, so it can be safely
 ignored if you, for some odd reason, subscribe to this blog.</p>
-<div class="markdown-heading"><h2 class="heading-element">Projects</h2><a id="user-content-projects" class="anchor" aria-label="Permalink: Projects" href="#projects"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<div class="markdown-heading"><h2 class="heading-element" id="projects">Projects</h2></div>
 <p>I was given a list of open source projects in the Bitcoin space to choose from
 with the goal of becoming a contributor and immersing oneself into the project's
 community.</p>
@@ -31,7 +37,7 @@ LLMs and acting as 10x devs and I would be overshadowed in the program. But then
 I remembered two things: how slow open source can be and how I myself hate
 reviewing LLM contributions. Prioritizing small, quality changes always seems
 better as a first-time contributor anyways.</p>
-<div class="markdown-heading"><h3 class="heading-element">bhwi</h3><a id="user-content-bhwi" class="anchor" aria-label="Permalink: bhwi" href="#bhwi"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<div class="markdown-heading"><h3 class="heading-element" id="bhwi">bhwi</h3></div>
 <p>The project that I chose was <a href="https://github.com/wizardsardine/bhwi">bhwi</a>,
 which is a re-implementation of <a href="https://github.com/bitcoin-core/HWI">HWI</a>
 (hardware wallet interface) written in Rust and with an interesting architecture
@@ -41,13 +47,13 @@ project and there is a lot of room for contributions. I happen to be the first
 contributor other than its author, so it's quite cozy and I receive almost
 immediate feedback on my PRs. On top of that, I love hardware wallets and have
 written some code for them in the past, so it was a perfect choice for me.</p>
-<div class="markdown-heading"><h4 class="heading-element">Status</h4><a id="user-content-status" class="anchor" aria-label="Permalink: Status" href="#status"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<div class="markdown-heading"><h4 class="heading-element" id="status">Status</h4></div>
 <p>I'm going to be slowly piecing together the features of this project to reach
 parity with the Python HWI project. I have a list of functionalities to
 implement, so it should keep me busy for a while. There isn't much urgency to
 get the project finished, so I will be taking my time and making mindful
 contributions with no clanker helping me.</p>
-<div class="markdown-heading"><h3 class="heading-element">rust-miniscript</h3><a id="user-content-rust-miniscript" class="anchor" aria-label="Permalink: rust-miniscript" href="#rust-miniscript"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<div class="markdown-heading"><h3 class="heading-element" id="rust-miniscript">rust-miniscript</h3></div>
 <p>After tinkering with the hardware wallet interface, it led me to needing the
 <a href="https://github.com/rust-bitcoin/rust-miniscript">rust-miniscript</a> crate so that
 I could use output descriptors and miniscript. Somewhere along the line, I
@@ -58,12 +64,13 @@ starting this side quest, I realized I was spending more time on it than the
 main storyline (bhwi) for the second half of the month. Contributing to an
 established project with many users and contributors drives more interest for
 me.</p>
-<div class="markdown-heading"><h4 class="heading-element">Status</h4><a id="user-content-status-1" class="anchor" aria-label="Permalink: Status" href="#status-1"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<div class="markdown-heading"><h4 class="heading-element" id="status-1">Status</h4></div>
 <p>I have already gotten a couple PRs merged and have another one open. There are a
 few existing issues on my radar that I would like to take a stab at, which will
 make it easier and more robust to use in bhwi. I've also started reviewing PRs
 to help learn the codebase more and gain knowledge from observing Andrew
 Poelstra and other maintainers/contributors.</p>
+          </main>
             <footer><nav class="craftering-nav" aria-label="Craftering navigation">
   <a class="craftering-arrow" href="https://craftering.systemcrafters.net/@trev/previous" rel="nofollow" aria-label="Previous site in the Craftering"><span aria-hidden="true">←</span></a>
   <a class="project-badge craftering-badge" href="https://craftering.systemcrafters.net/" rel="nofollow" aria-label="Craftering (System Crafters)">

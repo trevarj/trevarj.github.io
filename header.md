@@ -1,5 +1,9 @@
 # trev's website
 
-[Home](/index.html)
-[Posts](/posts/index.html)
-[About](/about/index.html)
+<!-- raw -->
+<nav class="site-nav" aria-label="Primary">
+  <a href="/index.html">Home</a>
+  <a href="/posts/index.html">Posts</a>
+  <a href="/about/index.html">About</a>
+</nav>
+<!-- endraw -->

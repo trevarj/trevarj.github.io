@@ -1,19 +1,25 @@
 <!DOCTYPE html>
+<html lang="en">
           <head>
             <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1">
             <link rel="shortcut icon" type="image/png" href="/favicon.png">
             <link rel="stylesheet" href="/static/style.css">
             <title>[BOSS] Bitcoin Core Dev Build with Guix</title>
           </head>
           <body>
-          <header><div class="markdown-heading"><h1 class="heading-element">trev's website</h1><a id="user-content-trevs-website" class="anchor" aria-label="Permalink: trev's website" href="#trevs-website"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
-<p><a href="/index.html">Home</a>
-<a href="/posts/index.html">Posts</a>
-<a href="/about/index.html">About</a></p></header>
-            <div class="markdown-heading"><h1 class="heading-element">[BOSS] Bitcoin Core Dev Build with Guix</h1><a id="user-content-boss-bitcoin-core-dev-build-with-guix" class="anchor" aria-label="Permalink: [BOSS] Bitcoin Core Dev Build with Guix" href="#boss-bitcoin-core-dev-build-with-guix"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+          <a class="skip-link" href="#main-content">Skip to content</a>
+          <header><div class="markdown-heading"><h1 class="heading-element" id="trevs-website">trev's website</h1></div>
+<nav class="site-nav" aria-label="Primary">
+  <a href="/index.html">Home</a>
+  <a href="/posts/index.html">Posts</a>
+  <a href="/about/index.html">About</a>
+</nav></header>
+          <main id="main-content" tabindex="-1">
+            <div class="markdown-heading"><h1 class="heading-element" id="boss-bitcoin-core-dev-build-with-guix">[BOSS] Bitcoin Core Dev Build with Guix</h1></div>
 
 <p><sub>No AI was used to write this post.</sub></p>
-<div class="markdown-heading"><h2 class="heading-element">Intro</h2><a id="user-content-intro" class="anchor" aria-label="Permalink: Intro" href="#intro"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<div class="markdown-heading"><h2 class="heading-element" id="intro">Intro</h2></div>
 <p>I just recently finished up the first month of the 2026 <a href="https://bosschallenge.xyz/" rel="nofollow">BOSS
 Challenge</a>, which is a multi-month initiative,
 hosted by Chaincode Labs, to get people interested in Bitcoin open-source
@@ -30,8 +36,8 @@ reproducible nature and
 <a href="https://guix.gnu.org/blog/2023/the-full-source-bootstrap-building-from-source-all-the-way-down/" rel="nofollow">bootstrapability</a>
 (see this <a href="https://www.youtube.com/watch?v=I2iShmUTEl8" rel="nofollow">presentation by Carl
 Dong</a>).</p>
-<div class="markdown-heading"><h2 class="heading-element">Building Bitcoin Core with Guix for development use</h2><a id="user-content-building-bitcoin-core-with-guix-for-development-use" class="anchor" aria-label="Permalink: Building Bitcoin Core with Guix for development use" href="#building-bitcoin-core-with-guix-for-development-use"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
-<div class="markdown-heading"><h3 class="heading-element">Requirements</h3><a id="user-content-requirements" class="anchor" aria-label="Permalink: Requirements" href="#requirements"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<div class="markdown-heading"><h2 class="heading-element" id="building-bitcoin-core-with-guix-for-development-use">Building Bitcoin Core with Guix for development use</h2></div>
+<div class="markdown-heading"><h3 class="heading-element" id="requirements">Requirements</h3></div>
 <ul>
 <li>
 <a href="https://guix.gnu.org/manual/1.4.0/en/html_node/Installation.html" rel="nofollow">Guix</a> - the package manager</li>
@@ -41,7 +47,7 @@ Dong</a>).</p>
 <p>You can ignore <code>direnv</code> and the <code>.envrc</code> file if you just want to use <code>guix shell</code> instead. Direnv will automatically call <code>guix shell</code> for you when you
 enter the directory. This is really useful for editor integration so the editor
 can get the correct environment, or just to set some env vars automatically.</p>
-<div class="markdown-heading"><h3 class="heading-element">Setup Steps</h3><a id="user-content-setup-steps" class="anchor" aria-label="Permalink: Setup Steps" href="#setup-steps"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<div class="markdown-heading"><h3 class="heading-element" id="setup-steps">Setup Steps</h3></div>
 <p>We will put the <code>manifest.scm</code> and <code>.envrc</code> in a parent dir "bitcoin-dev", so
 that we don't need to track these files in the <code>bitcoin</code> repo.</p>
 <div class="highlight highlight-source-shell"><pre>$ mkdir bitcoin-dev <span class="pl-k">&amp;&amp;</span> <span class="pl-c1">cd</span> bitcoin-dev
@@ -75,15 +81,15 @@ $ <span class="pl-c1">cd</span> bitcoin</pre></div>
   <span class="pl-s"><span class="pl-pds">"</span>zeromq<span class="pl-pds">"</span></span>))</pre></div>
 <p>I'm using clang to build cause it seems to be faster and more efficient with
 memory. Still need gcc for some libs.</p>
-<div class="markdown-heading"><h3 class="heading-element">Direnv</h3><a id="user-content-direnv" class="anchor" aria-label="Permalink: Direnv" href="#direnv"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<div class="markdown-heading"><h3 class="heading-element" id="direnv">Direnv</h3></div>
 <p>Press "Enter" and you should see direnv tell you to <code>direnv allow</code> and then
 "Enter" again so it loads the environment. This will take a while the first time
 because Guix will be pulling in dependencies.</p>
-<div class="markdown-heading"><h3 class="heading-element">Guix Shell</h3><a id="user-content-guix-shell" class="anchor" aria-label="Permalink: Guix Shell" href="#guix-shell"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<div class="markdown-heading"><h3 class="heading-element" id="guix-shell">Guix Shell</h3></div>
 <p>If you don't have direnv, or don't want to use it, you can just do <code>guix shell</code>
 in the <code>bitcoin-dev/</code> directory and it will give you a shell that has the
 environment from <code>manifest.scm</code>.</p>
-<div class="markdown-heading"><h3 class="heading-element">Building Bitcoin Core</h3><a id="user-content-building-bitcoin-core" class="anchor" aria-label="Permalink: Building Bitcoin Core" href="#building-bitcoin-core"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<div class="markdown-heading"><h3 class="heading-element" id="building-bitcoin-core">Building Bitcoin Core</h3></div>
 <p>For building, you can refer to the <code>doc/build-unix.md</code> file for specific parameters, but I'm using this:</p>
 <div class="highlight highlight-source-shell"><pre>$ cmake -B build -DCMAKE_CXX_COMPILER=clang++ -DCMAKE_C_COMPILER=clang -DENABLE_WALLET=ON -DWITH_ZMQ=ON
 $ cmake --build build
@@ -93,6 +99,7 @@ $ cmake --build build
 <p>You can update your PATH variable in an <code>.envrc</code> of another project
 that may require using one of them, like with the BOSS challenges.</p>
 <p>Pretty easy and no hunting for dependencies on your specific distro.</p>
+          </main>
             <footer><nav class="craftering-nav" aria-label="Craftering navigation">
   <a class="craftering-arrow" href="https://craftering.systemcrafters.net/@trev/previous" rel="nofollow" aria-label="Previous site in the Craftering"><span aria-hidden="true">←</span></a>
   <a class="project-badge craftering-badge" href="https://craftering.systemcrafters.net/" rel="nofollow" aria-label="Craftering (System Crafters)">
