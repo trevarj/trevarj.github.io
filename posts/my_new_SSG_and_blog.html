@@ -1,30 +1,36 @@
 <!DOCTYPE html>
+<html lang="en">
           <head>
             <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1">
             <link rel="shortcut icon" type="image/png" href="/favicon.png">
             <link rel="stylesheet" href="/static/style.css">
             <title>My New SSG and Blog</title>
           </head>
           <body>
-          <header><div class="markdown-heading"><h1 class="heading-element">trev's website</h1><a id="user-content-trevs-website" class="anchor" aria-label="Permalink: trev's website" href="#trevs-website"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
-<p><a href="/index.html">Home</a>
-<a href="/posts/index.html">Posts</a>
-<a href="/about/index.html">About</a></p></header>
-            <div class="markdown-heading"><h1 class="heading-element">My New SSG and Blog</h1><a id="user-content-my-new-ssg-and-blog" class="anchor" aria-label="Permalink: My New SSG and Blog" href="#my-new-ssg-and-blog"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+          <a class="skip-link" href="#main-content">Skip to content</a>
+          <header><div class="markdown-heading"><h1 class="heading-element" id="trevs-website">trev's website</h1></div>
+<nav class="site-nav" aria-label="Primary">
+  <a href="/index.html">Home</a>
+  <a href="/posts/index.html">Posts</a>
+  <a href="/about/index.html">About</a>
+</nav></header>
+          <main id="main-content" tabindex="-1">
+            <div class="markdown-heading"><h1 class="heading-element" id="my-new-ssg-and-blog">My New SSG and Blog</h1></div>
 
 <p>Welcome to my revamped blog that I made with my latest tinker project,
 <a href="https://github.com/trevarj/poogo">poogo</a>.</p>
 <p>Poogo is a static-site generator written in bash, which utilizes the <a href="https://docs.github.com/en/rest/markdown">Github
 markdown API</a> to convert Markdown into
 HTML.</p>
-<div class="markdown-heading"><h2 class="heading-element">Hugo -&gt; Poogo</h2><a id="user-content-hugo---poogo" class="anchor" aria-label="Permalink: Hugo -&gt; Poogo" href="#hugo---poogo"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<div class="markdown-heading"><h2 class="heading-element" id="hugo---poogo">Hugo -&gt; Poogo</h2></div>
 <p>With this I can say goodbye to <a href="https://gohugo.io/" rel="nofollow">Hugo</a> (<code>sudo emerge --unmerge hugo</code>) and stop complaining about how I don't want to learn Hugo
 themes or figure out how to work it. I will say that Hugo is quite nice and
 simple enough, but I don't even need such power for my blog that has zero
 readers and is hosted on Github Pages. So, I finally convinced myself to
 frantically slap together a single <code>bash(1)</code> script that can do everything I
 need.</p>
-<div class="markdown-heading"><h2 class="heading-element">Requirements</h2><a id="user-content-requirements" class="anchor" aria-label="Permalink: Requirements" href="#requirements"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<div class="markdown-heading"><h2 class="heading-element" id="requirements">Requirements</h2></div>
 <p>I wanted to create a simple tool for a simple blog. Also, it's pretty fun to
 push Unix tools to the limit and scour StackOverflow looking for the coolest
 one-liners and tricks.</p>
@@ -48,7 +54,7 @@ CSS</a>, and of course <a href="https://nordtheme.com" rel="nofollow">Nord color
 palette</a>
 </li>
 </ol>
-<div class="markdown-heading"><h2 class="heading-element">Reflections</h2><a id="user-content-reflections" class="anchor" aria-label="Permalink: Reflections" href="#reflections"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<div class="markdown-heading"><h2 class="heading-element" id="reflections">Reflections</h2></div>
 <p>I got to the MVP after only tinkering on and off for a few days. Basically using
 shell-driven development (not as cool as a REPL, but pretty good!) and hacking
 stuff together until it works. I am not super proud of the code itself, but I
@@ -73,6 +79,7 @@ even if it sometimes feels inelegant or the solution is cryptic at first glance.
 <p>Since <code>sed</code> doesn't have a return code of <code>1</code> when there is no match, you have
 to do a little trick using <code>/matchRegex/s command/options</code> instead of the
 traditional <code>s/find/replace/options</code>.</p>
+          </main>
             <footer><nav class="craftering-nav" aria-label="Craftering navigation">
   <a class="craftering-arrow" href="https://craftering.systemcrafters.net/@trev/previous" rel="nofollow" aria-label="Previous site in the Craftering"><span aria-hidden="true">←</span></a>
   <a class="project-badge craftering-badge" href="https://craftering.systemcrafters.net/" rel="nofollow" aria-label="Craftering (System Crafters)">

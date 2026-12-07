@@ -1,8 +1,4 @@
 
-<!-- raw -->
-<main class="home-index">
-<!-- endraw -->
-
 ## Contact
 
 `trev` on libera.chat IRC
@@ -11,15 +7,7 @@ GPG: `A6C2 0D0C 2AD8 38F9 4907 0EA3 A52D 6879 4EBE D758`
 
 ## Posts
 
-<!-- raw -->
-<div class="home-posts">
-<!-- endraw -->
-
 %POSTS%
-
-<!-- raw -->
-</div>
-<!-- endraw -->
 
 ## Publications
 
@@ -71,7 +59,3 @@ GPG: `A6C2 0D0C 2AD8 38F9 4907 0EA3 A52D 6879 4EBE D758`
 
 All my other side projects can be found on [github](https://github.com/trevarj?tab=repositories&q=&type=&language=&sort=stargazers)
 and [codeberg](https://codeberg.org/trevarj)<a class="easter-egg-link" href="/game/" aria-label="secret room">.</a>
-
-<!-- raw -->
-</main>
-<!-- endraw -->
