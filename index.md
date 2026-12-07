@@ -1,4 +1,8 @@
 
+<!-- raw -->
+<main class="home-index">
+<!-- endraw -->
+
 ## Contact
 
 `trev` on libera.chat IRC
@@ -7,16 +11,24 @@ GPG: `A6C2 0D0C 2AD8 38F9 4907 0EA3 A52D 6879 4EBE D758`
 
 ## Posts
 
+<!-- raw -->
+<div class="home-posts">
+<!-- endraw -->
+
 %POSTS%
+
+<!-- raw -->
+</div>
+<!-- endraw -->
 
 ## Publications
 
-<tt>[ARM Assembly Language with Hardware Experiments](https://link.springer.com/book/10.1007/978-3-319-11704-1)</tt> A textbook that I co-authored.
+[ARM Assembly Language with Hardware Experiments](https://link.springer.com/book/10.1007/978-3-319-11704-1) - A textbook that I co-authored.
 
 ## Projects
 
 <!-- raw -->
-<div class="project-badges" aria-label="Project sites">
+<div class="project-badges badge-reader" aria-label="Project sites">
   <a class="btc-foss-badge" href="/btc_foss/" aria-label="BTC FOSS">
     <img src="/static/assets/btc_foss.png" alt="" width="2338" height="744">
   </a>
@@ -59,3 +71,7 @@ GPG: `A6C2 0D0C 2AD8 38F9 4907 0EA3 A52D 6879 4EBE D758`
 
 All my other side projects can be found on [github](https://github.com/trevarj?tab=repositories&q=&type=&language=&sort=stargazers)
 and [codeberg](https://codeberg.org/trevarj)<a class="easter-egg-link" href="/game/" aria-label="secret room">.</a>
+
+<!-- raw -->
+</main>
+<!-- endraw -->

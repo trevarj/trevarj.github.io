@@ -13,8 +13,15 @@
       system = "x86_64-linux";
       pkgs = import nixpkgs { inherit system; };
       poogoScript = builtins.replaceStrings
-        [ "source ~/.config/poogo/config.env" ]
-        [ "SITE_URL=https://trevs.site\n  GH_TOKEN=\${GH_TOKEN:-}" ]
+        [
+          "source ~/.config/poogo/config.env"
+          ''<meta charset=\"UTF-8\">''
+        ]
+        [
+          "SITE_URL=https://trevs.site\n  GH_TOKEN=\${GH_TOKEN:-}"
+          ''<meta charset=\"UTF-8\">
+            <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">''
+        ]
         (builtins.readFile "${poogo}/poogo");
       serve = pkgs.writeShellScript "serve-site" ''
         echo "Serving site at http://127.0.0.1:''${PORT:-8000}/"
