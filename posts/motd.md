@@ -42,9 +42,13 @@ That made me laugh, happy, sad and mad all at the same time!
 
 ## Screenshots
 
-[![motd chat list][chat-list]][motd]
-[![motd conversation][chat]][motd]
-[![motd file uploader][file-uploader]][motd]
+<!-- raw -->
+<div class="article-gallery">
+  <a href="https://trevs.site/motd/" rel="nofollow"><img src="https://raw.githubusercontent.com/trevarj/motd/main/screenshots/chat-list.png" alt="motd chat list" width="1080" height="2400"></a>
+  <a href="https://trevs.site/motd/" rel="nofollow"><img src="https://raw.githubusercontent.com/trevarj/motd/main/screenshots/chat.png" alt="motd conversation" width="1080" height="2400"></a>
+  <a href="https://trevs.site/motd/" rel="nofollow"><img src="https://raw.githubusercontent.com/trevarj/motd/main/screenshots/file-uploader.png" alt="motd file uploader" width="1080" height="2400"></a>
+</div>
+<!-- endraw -->
 
 ## Install
 
@@ -64,6 +68,3 @@ That made me laugh, happy, sad and mad all at the same time!
 [f-droid]: https://f-droid.org/packages/io.github.trevarj.motd
 [issues]: https://github.com/trevarj/motd/issues
 [irc]: https://web.libera.chat/#motd
-[chat-list]: https://raw.githubusercontent.com/trevarj/motd/main/screenshots/chat-list.png
-[chat]: https://raw.githubusercontent.com/trevarj/motd/main/screenshots/chat.png
-[file-uploader]: https://raw.githubusercontent.com/trevarj/motd/main/screenshots/file-uploader.png
