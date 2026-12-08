@@ -17,6 +17,7 @@
         import sys
         from datetime import datetime
         from html import escape, unescape
+        from itertools import groupby
 
         # Match only GitHub's permalink markup and Poogo's generated post rows.
         heading = re.compile(
@@ -35,12 +36,32 @@
                 return f'{wrapper}<{tag} class="heading-element" id="{slug}">{content}</{tag}></div>'
             return heading.sub(heading_id, html)
 
-        def posts(match):
-            rows = ['<ol class="post-list" role="list">']
-            for date, link in re.findall(post_row, match[1]):
+        def post_rows(content):
+            for match in re.finditer(post_row, content):
+                date, link = match.groups()
                 iso_date = datetime.strptime(date, "%d %b %Y").date().isoformat()
-                rows.append(f'  <li><time datetime="{iso_date}">{date}</time> {link}</li>')
-            return "\n".join([*rows, "</ol>"])
+                yield iso_date[:4], f'<li><time datetime="{iso_date}">{date}</time> {link}</li>'
+
+        def ordered_posts(rows, indent=""):
+            return "\n".join([
+                f'{indent}<ol class="post-list" role="list">',
+                *(f'{indent}  {row}' for _, row in rows),
+                f'{indent}</ol>',
+            ])
+
+        def posts(match, archive=False):
+            rows = post_rows(match[1])
+            if not archive:
+                return ordered_posts(rows)
+            sections = ['<h1 id="posts">Posts</h1>']
+            for year, entries in groupby(rows, key=lambda row: row[0]):
+                sections.extend((
+                    '            <div class="archive-year">',
+                    f'              <h2 id="year-{year}">{year}</h2>',
+                    ordered_posts(entries, "              "),
+                    "            </div>",
+                ))
+            return "\n".join(sections)
 
         def page(html, route):
             html = html.replace("<!DOCTYPE html>\n", '<!DOCTYPE html>\n<html lang="en">\n', 1)
@@ -49,10 +70,13 @@
                 '<body>\n          <a class="skip-link" href="#main-content">Skip to content</a>\n',
                 1,
             )
-            home_class = ' class="home-index"' if route == "index.html" else ""
+            main_class = {
+                "index.html": ' class="home-index"',
+                "posts/index.html": ' class="post-archive"',
+            }.get(route, "")
             html = html.replace(
                 "</header>\n            ",
-                f'</header>\n          <main id="main-content" tabindex="-1"{home_class}>\n            ',
+                f'</header>\n          <main id="main-content" tabindex="-1"{main_class}>\n            ',
                 1,
             )
             html = html.replace("\n            <footer>", "\n          </main>\n            <footer>", 1)
@@ -60,7 +84,7 @@
                 href = f'href="/{route}"'
                 html = html.replace(href, f'{href} aria-current="page"', 1)
             if route in ("index.html", "posts/index.html"):
-                html = post_list.sub(posts, html, count=1)
+                html = post_list.sub(lambda match: posts(match, archive=route == "posts/index.html"), html, count=1)
             return headings(html)
 
         if __name__ == "__main__":
@@ -125,6 +149,24 @@
           (writeShellScriptBin "poogo" poogoScript)
         ];
       };
+
+      checks.${system}.post-archive = pkgs.runCommand "post-archive" { } ''
+        ${pkgs.python3}/bin/python3 - ${poogoHtml} <<'PY'
+        import runpy
+        import sys
+
+        page = runpy.run_path(sys.argv[1])["page"]
+        rows = '<tt>01 Jan 2026 </tt> <a href="/posts/new.html">New</a><br>' \
+               '<tt>31 Dec 2025 </tt> <a href="/posts/old.html">Old</a><br>'
+        archive = page(f"<p>{rows}</p>", "posts/index.html")
+        assert archive.index('id="year-2026"') < archive.index('href="/posts/new.html"')
+        assert archive.index('href="/posts/new.html"') < archive.index('id="year-2025"')
+        assert archive.index('id="year-2025"') < archive.index('href="/posts/old.html"')
+        empty = page("<p>POOGOEMPTYPOSTLIST</p>", "posts/index.html")
+        assert '<h1 id="posts">Posts</h1>' in empty and "<ol" not in empty
+        PY
+        touch "$out"
+      '';
 
       apps.${system}.default = {
         type = "app";

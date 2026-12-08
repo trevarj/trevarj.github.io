@@ -1,21 +1,9 @@
-
-## Contact
-
-`trev` on libera.chat IRC
-
-GPG: `A6C2 0D0C 2AD8 38F9 4907 0EA3 A52D 6879 4EBE D758`
-
 ## Posts
 
 %POSTS%
 
-## Publications
-
 <!-- raw -->
-<p class="publication">
-  <a href="https://link.springer.com/book/10.1007/978-3-319-11704-1" rel="nofollow">ARM Assembly Language with Hardware Experiments</a>
-  <span>A textbook that I co-authored.</span>
-</p>
+<a class="all-posts" href="/posts/index.html">All posts</a>
 <!-- endraw -->
 
 ## Projects
@@ -78,3 +66,20 @@ GPG: `A6C2 0D0C 2AD8 38F9 4907 0EA3 A52D 6879 4EBE D758`
 
 All my other side projects can be found on [github](https://github.com/trevarj?tab=repositories&q=&type=&language=&sort=stargazers)
 and [codeberg](https://codeberg.org/trevarj)<a class="easter-egg-link" href="/game/" aria-label="secret room">.</a>
+
+<!-- raw -->
+<div class="home-notes">
+  <div>
+    <h2 id="publications">Publications</h2>
+    <p class="publication">
+      <a href="https://link.springer.com/book/10.1007/978-3-319-11704-1" rel="nofollow">ARM Assembly Language with Hardware Experiments</a>
+      <span>A textbook that I co-authored.</span>
+    </p>
+  </div>
+  <div>
+    <h2 id="contact">Contact</h2>
+    <p><code>trev</code> on libera.chat IRC</p>
+    <p>GPG: <code>A6C2 0D0C 2AD8 38F9 4907 0EA3 A52D 6879 4EBE D758</code></p>
+  </div>
+</div>
+<!-- endraw -->
